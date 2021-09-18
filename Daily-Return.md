@@ -1,0 +1,1 @@
+https://quantdare.com/calculate-monthly-returns-with-pandas/
